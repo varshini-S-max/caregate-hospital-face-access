@@ -1,0 +1,6 @@
+# headless OpenCV works on servers / Streamlit Cloud (no libGL error)
+opencv-python-headless>=4.8.0,<5
+numpy>=1.24
+streamlit>=1.30
+pandas>=2.0
+tzdata
